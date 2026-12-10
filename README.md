@@ -68,8 +68,8 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 
 ### Topic 3: Methods and Arrays
 - **What I learned:** I learned how to organize code using methods and store multiple values using arrays.
-- **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](03-Methods-and-Arrays)
+- **What was hard, and what helped:** I initially struggled with using arrays and accessing their values in the (Grade Classification activity). Taking my time to understand how arrays work with loops helped me complete the program. 
+- **My best program here:** [link to the file](Grade Classification activity)
 
 ### Topic 4: Classes and Objects
 - **What I learned:** ...
