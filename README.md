@@ -28,8 +28,8 @@ Hi! I'm **[your first name]**. In two or three sentences, tell the reader who yo
 
 | Folder | Hurtado tile | What's inside |
 |---|---|---|
-| [01-Java-Basics](01-Java-Basics) | Topic 1 | Variables, operators, print format, user input, WW1 and ST1 programs |
-| [02-Control-Structures](02-Control-Structures) | Topic 2 | If-else, switch, loops, nested loops, WW2 and PT1 |
+| [01-Java-Basics](01-Java-Basics) | Topic 1 | Variables, operators, print format, user input |
+| [02-Control-Structures](02-Control-Structures) | Topic 2 | If-else, switch, loops, nested loops |
 | [03-Methods-and-Arrays](03-Methods-and-Arrays) | Topic 3 | Methods and one-dimensional arrays |
 | [04-Classes-and-Objects](04-Classes-and-Objects) | Topic 4 | Classes, objects, constructors, encapsulation |
 | [05-Inheritance](05-Inheritance) | Topic 5 | Extends, super, overriding |
