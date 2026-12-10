@@ -40,8 +40,8 @@ After senior high school, I hope to either pursue a degree in Computer Science o
 ## My Journey in Pre-CS
 
 ### Before and after
-Before this strand, I thought programming was ...
-Now, programming for me is ...
+Before this strand, I thought programming was mostly about memorizing codes and understanding complicated concepts.
+Now, programming for me is more about learning from my mistakes rather than trying to make everything perfect. It also involves creativity and logical thinking.
 
 ### The program I'm proudest of
 ...
