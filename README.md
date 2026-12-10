@@ -77,8 +77,8 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 - **My best program here:** [[link to the file](https://github.com/vtancoo/foop-portfolio/tree/main/04-Classes-and-Objects/School%20Coop%20Item)](School Coop Item activity)
 
 ### Topic 5: Inheritance
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
+- **What I learned:** I learned how child classes inherit from a parent class using extends, as well as how to use super and method overriding to avoid repeating code.
+- **What was hard, and what helped:** I initially struggled with managing three different classes in the (School Coop Item (Inheritance) activity). Reviewing the lessons and understanding how classes connect to eachother helped me complete the program.
 - **My best program here:** [link to the file](05-Inheritance)
 
 ---
