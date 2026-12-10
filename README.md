@@ -62,7 +62,7 @@ I made and what caused them. However, spending time reviewing the lessons and le
 
 ### Topic 2: Control Structures
 - **What I learned:** I learned how to control the flow of a program using conditional statements, loops, nested loops, break, and continue.
-  - **What was hard, and what helped:** I initially struggled with nested loops in the **Classroom Seat Plan activity**. Taking my time understanding loops helped me complete the program.
+- **What was hard, and what helped:** I initially struggled with nested loops in the **Classroom Seat Plan activity**. Taking my time understanding loops helped me complete the program.
 - **My best program here:** [[link to the file](https://github.com/vtancoo/foop-portfolio/tree/main/02-Control-Structures/Looping%20Statements%20(For%2C%20While%2C%20Do%20While)/E-Wallet%20Program)]**(E-Wallet Program)**
 
 ### Topic 3: Methods and Arrays
