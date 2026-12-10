@@ -11,7 +11,8 @@
 
 ## About Me
 
-Hi! I'm **[Vince]**. In two or three sentences, tell the reader who you are and what you hope to take in college.
+Hi! I'm **[Vince]**, a Grade 12 Pre-CS student at Ateneo de Davao University who enjoys playing video games and is eager to learn more about technology.
+After senior high school, I hope to either pursue a degree in Computer Science or Information Technology to further enhance my knowledge and skills.
 
 ---
 
