@@ -1,7 +1,7 @@
 # foop-portfolio
 # [Vince Jule M. Tanco]: FOOP Portfolio
 
-> One short line about you. Example: Grade 12 Pre-CS learner who likes solving problems with Java.
+> A Grade 12 Pre-CS learner who enjoys gaming and leveling up his programming skills.
 
 **School:** Ateneo de Davao University Senior High School
 **Course:** Fundamentals of Object-Oriented Programming (Java)
