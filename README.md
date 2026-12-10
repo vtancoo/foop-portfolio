@@ -57,8 +57,8 @@ I made and what caused them. However, spending time reviewing the lessons and le
 Write one short reflection for every Topic tile in Hurtado, in the same order. Use the same three bullets each time.
 
 ### Topic 1: Java Basics
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
+- **What I learned:** I learned the basics of Java, including variables, data types, operators, user input, and proper output formatting.
+- **What was hard, and what helped:** I initially struggled with output formatting and escape sequences in (Samal Day Trip Budget). Reviewing the lessons helped me understand how to use them  correctly. 
 - **My best program here:** [[link to the file](https://github.com/vtancoo/foop-portfolio/tree/main/01-Java-Basics/Samal%20Day%20Trip%20Budget%20(Hard))](Samal Day Trip Budget)
 
 ### Topic 2: Control Structures
