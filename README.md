@@ -72,8 +72,8 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 - **My best program here:** [[link to the file](https://github.com/vtancoo/foop-portfolio/blob/main/03-Methods-and-Arrays/Grade%20Classificiation/Tanco.java)](Grade Classification activity)
 
 ### Topic 4: Classes and Objects
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
+- **What I learned:** I learned how to create classes and objects and use constructors, getters, setters, and encapsulation.
+- **What was hard, and what helped:** I initially struggled with constructors and understanding how getters and setters work in the (School Coop Item activity). Reviewing the lessons repeatedly helped me understand them.
 - **My best program here:** [link to the file](04-Classes-and-Objects)
 
 ### Topic 5: Inheritance
