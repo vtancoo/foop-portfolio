@@ -69,7 +69,7 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 ### Topic 3: Methods and Arrays
 - **What I learned:** I learned how to organize code using methods and store multiple values using arrays.
 - **What was hard, and what helped:** I initially struggled with using arrays and accessing their values in the (Grade Classification activity). Taking my time to understand how arrays work with loops helped me complete the program. 
-- **My best program here:** [link to the file](Grade Classification activity)
+- **My best program here:** [[link to the file](https://github.com/vtancoo/foop-portfolio/blob/main/03-Methods-and-Arrays/Grade%20Classificiation/Tanco.java)](Grade Classification activity)
 
 ### Topic 4: Classes and Objects
 - **What I learned:** ...
