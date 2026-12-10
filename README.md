@@ -54,7 +54,6 @@ I made and what caused them. However, spending time reviewing the lessons and le
 
 ## What I Learned in Each Topic
 
-Write one short reflection for every Topic tile in Hurtado, in the same order. Use the same three bullets each time.
 
 ### Topic 1: Java Basics
 - **What I learned:** I learned the basics of Java, including variables, data types, operators, user input, and proper output formatting.
@@ -86,10 +85,7 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 ## Final Reflection
 
 ### Did Pre-CS help me choose my college course?
-Am I more sure or less sure about taking CS or IT? Did I start thinking about another course? Why?
-...
-
-> There is no wrong answer here. Finding out that programming is not for you is just as useful as finding out it is.
+Pre-CS made me more interested in pursuing either Computer Science or Information Technology. Throughout my experience, these two courses stood out to me, especially  since I want to make my own application or video game someday. Although I am still undecided, I want to further explore and see what technology has to offer and gain a better understanding of which course really fits me before making my final decision.
 
 ### My advice to an incoming Grade 11 Pre-CS learner
-...
+My advice is to always take your time and not put too pressure on yourself. Be patient, and rather than being discouraged of making mistakes, use them to learn and improve. 
