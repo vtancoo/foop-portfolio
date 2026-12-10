@@ -74,7 +74,7 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 ### Topic 4: Classes and Objects
 - **What I learned:** I learned how to create classes and objects and use constructors, getters, setters, and encapsulation.
 - **What was hard, and what helped:** I initially struggled with constructors and understanding how getters and setters work in the (School Coop Item activity). Reviewing the lessons repeatedly helped me understand them.
-- **My best program here:** [link to the file](04-Classes-and-Objects)
+- **My best program here:** [link to the file](School Coop Item activity)
 
 ### Topic 5: Inheritance
 - **What I learned:** ...
