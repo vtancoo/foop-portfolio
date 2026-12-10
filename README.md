@@ -67,7 +67,7 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 - **My best program here:** [[link to the file](https://github.com/vtancoo/foop-portfolio/tree/main/02-Control-Structures/Looping%20Statements%20(For%2C%20While%2C%20Do%20While)/E-Wallet%20Program)](E-Wallet Program)
 
 ### Topic 3: Methods and Arrays
-- **What I learned:** ...
+- **What I learned:** I learned how to organize code using methods and store multiple values using arrays.
 - **What was hard, and what helped:** (name the exact activity)
 - **My best program here:** [link to the file](03-Methods-and-Arrays)
 
