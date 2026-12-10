@@ -44,10 +44,11 @@ Before this strand, I thought programming was mostly about memorizing codes and 
 Now, programming for me is more about learning from my mistakes rather than trying to make everything perfect. It also involves creativity and logical thinking.
 
 ### The program I'm proudest of
-...
+The program I'm proudest of is the School Coop Inheritance program because, despite the trouble I had, I was able to overcome the challenges through patience and perseverance. 
 
 ### The program that almost made me give up
-...
+The School Coop Inheritance program almost made me give up because I had a hard time managing three classes at once. I also often got confused about what errors
+I made and what caused them. However, spending time reviewing the lessons and learning from my mistakes helped me find the solution.
 
 ---
 
