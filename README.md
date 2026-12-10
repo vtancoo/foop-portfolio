@@ -59,12 +59,12 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 ### Topic 1: Java Basics
 - **What I learned:** I learned the basics of Java, including variables, data types, operators, user input, and proper output formatting.
 - **What was hard, and what helped:** I initially struggled with output formatting and escape sequences in **Samal Day Trip Budget**. Reviewing the lessons helped me understand how to use them  correctly. 
-- **My best program here:** [[link to the file](https://github.com/vtancoo/foop-portfolio/tree/main/01-Java-Basics/Samal%20Day%20Trip%20Budget%20(Hard))](Samal Day Trip Budget)
+- **My best program here:** [[link to the file](https://github.com/vtancoo/foop-portfolio/tree/main/01-Java-Basics/Samal%20Day%20Trip%20Budget%20(Hard))](**Samal Day Trip Budget**)
 
 ### Topic 2: Control Structures
 - **What I learned:** I learned how to control the flow of a program using conditional statements, loops, nested loops, break, and continue.
   - **What was hard, and what helped:** I initially struggled with nested loops in the **Classroom Seat Plan activity**. Taking my time understanding loops helped me complete the program.
-- **My best program here:** [[link to the file](https://github.com/vtancoo/foop-portfolio/tree/main/02-Control-Structures/Looping%20Statements%20(For%2C%20While%2C%20Do%20While)/E-Wallet%20Program)](E-Wallet Program)
+- **My best program here:** [[link to the file](https://github.com/vtancoo/foop-portfolio/tree/main/02-Control-Structures/Looping%20Statements%20(For%2C%20While%2C%20Do%20While)/E-Wallet%20Program)]**(E-Wallet Program)**
 
 ### Topic 3: Methods and Arrays
 - **What I learned:** I learned how to organize code using methods and store multiple values using arrays.
