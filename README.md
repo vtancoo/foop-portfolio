@@ -58,27 +58,27 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 
 ### Topic 1: Java Basics
 - **What I learned:** I learned the basics of Java, including variables, data types, operators, user input, and proper output formatting.
-- **What was hard, and what helped:** I initially struggled with output formatting and escape sequences in (Samal Day Trip Budget). Reviewing the lessons helped me understand how to use them  correctly. 
+- **What was hard, and what helped:** I initially struggled with output formatting and escape sequences in **Samal Day Trip Budget**. Reviewing the lessons helped me understand how to use them  correctly. 
 - **My best program here:** [[link to the file](https://github.com/vtancoo/foop-portfolio/tree/main/01-Java-Basics/Samal%20Day%20Trip%20Budget%20(Hard))](Samal Day Trip Budget)
 
 ### Topic 2: Control Structures
 - **What I learned:** I learned how to control the flow of a program using conditional statements, loops, nested loops, break, and continue.
-  - **What was hard, and what helped:** I initially struggled with nested loops in the (Classroom Seat Plan activity). Taking my time understanding loops helped me complete the program.
+  - **What was hard, and what helped:** I initially struggled with nested loops in the **Classroom Seat Plan activity**. Taking my time understanding loops helped me complete the program.
 - **My best program here:** [[link to the file](https://github.com/vtancoo/foop-portfolio/tree/main/02-Control-Structures/Looping%20Statements%20(For%2C%20While%2C%20Do%20While)/E-Wallet%20Program)](E-Wallet Program)
 
 ### Topic 3: Methods and Arrays
 - **What I learned:** I learned how to organize code using methods and store multiple values using arrays.
-- **What was hard, and what helped:** I initially struggled with using arrays and accessing their values in the (Grade Classification activity). Taking my time to understand how arrays work with loops helped me complete the program. 
+- **What was hard, and what helped:** I initially struggled with using arrays and accessing their values in the **Grade Classification activity**. Taking my time to understand how arrays work with loops helped me complete the program. 
 - **My best program here:** [[link to the file](https://github.com/vtancoo/foop-portfolio/blob/main/03-Methods-and-Arrays/Grade%20Classificiation/Tanco.java)](Grade Classification activity)
 
 ### Topic 4: Classes and Objects
 - **What I learned:** I learned how to create classes and objects and use constructors, getters, setters, and encapsulation.
-- **What was hard, and what helped:** I initially struggled with constructors and understanding how getters and setters work in the (School Coop Item activity). Reviewing the lessons repeatedly helped me understand them.
+- **What was hard, and what helped:** I initially struggled with constructors and understanding how getters and setters work in the **School Coop Item activity**. Reviewing the lessons repeatedly helped me understand them.
 - **My best program here:** [[link to the file](https://github.com/vtancoo/foop-portfolio/tree/main/04-Classes-and-Objects/School%20Coop%20Item)](School Coop Item activity)
 
 ### Topic 5: Inheritance
 - **What I learned:** I learned how child classes inherit from a parent class using extends, as well as how to use super and method overriding to avoid repeating code.
-- **What was hard, and what helped:** I initially struggled with managing three different classes in the (School Coop Item (Inheritance) activity). Reviewing the lessons and understanding how classes connect to eachother helped me complete the program.
+- **What was hard, and what helped:** I initially struggled with managing three different classes in the **School Coop Item (Inheritance) activity**. Reviewing the lessons and understanding how classes connect to eachother helped me complete the program.
 - **My best program here:** [[link to the file](https://github.com/vtancoo/foop-portfolio/tree/main/05-Inheritance/School%20Coop%20Item%20(Inheritance))](School Coop Item (Inheritance) activity)
 
 ---
