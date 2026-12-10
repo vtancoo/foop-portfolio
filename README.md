@@ -11,7 +11,7 @@
 
 ## About Me
 
-Hi! I'm **[your first name]**. In two or three sentences, tell the reader who you are and what you hope to take in college.
+Hi! I'm **[Vince]**. In two or three sentences, tell the reader who you are and what you hope to take in college.
 
 ---
 
